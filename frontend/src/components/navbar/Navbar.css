@@ -1,0 +1,24 @@
+.navbar {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+
+  .navbar-brand {
+    width: 70px;
+    height: auto;
+  }
+
+  .navbar-toggler {
+    border: none;
+    background-color: var(--over-flow);
+  }
+
+  .nav-link {
+    color: var(--over-flow);
+    cursor: pointer;
+  }
+  .nav-link:hover {
+    color: var(--red);
+  }
+}
