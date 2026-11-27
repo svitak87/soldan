@@ -59,8 +59,8 @@ export const Navbar = () => {
             </li>
 
             <li className="nav-item">
-              <a className="nav-link" href="#contacto">
-                Presupuesto
+              <a className="nav-link" href="#almacen">
+                Almacen
               </a>
             </li>
             <li className="nav-item">

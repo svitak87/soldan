@@ -22,7 +22,6 @@ export const Home = () => {
 
           <div className="hero-overlay">
             <div className="hero-content">
-              <span className="hero-category">SE DICE DE MI</span>
 
               <h1>
                 El proyecto de unos amigos en La Paternal: un pastrón
