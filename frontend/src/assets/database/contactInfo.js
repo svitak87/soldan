@@ -36,6 +36,6 @@ export const contactBlocksData = [
     id: 6,
     icon: "fa-solid fa-location-dot",
     title: "Ubicación",
-    text: "APaz Soldán 4971, La Paternal, CABA",
+    text: "Paz Soldán 4971, La Paternal, CABA",
   },
 ];

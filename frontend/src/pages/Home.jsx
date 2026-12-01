@@ -1,5 +1,9 @@
-import { Menu } from "../components/menu/Menu";
 import { Navbar } from "../components/navbar/Navbar";
+// import { InfoBlocks } from "../components/contact/Infoblocks";
+import { AboutUs } from "../components/aboutUs/AboutUs.jsx";
+import { Gallery } from "../components/gallery/Gallery";
+import { Location } from "../components/location/Location";
+import { Footer } from "../components/footer/Footer";
 import "./Home.css";
 
 export const Home = () => {
@@ -22,7 +26,6 @@ export const Home = () => {
 
           <div className="hero-overlay">
             <div className="hero-content">
-
               <h1>
                 El proyecto de unos amigos en La Paternal: un pastrón
                 inolvidable
@@ -35,11 +38,25 @@ export const Home = () => {
             </div>
           </div>
         </section>
-        <section>
-          <Menu />
+        {/* <section id="contact" className="contact-section">
+          <InfoBlocks />
+        </section> */}
+        <section id="about-us">
+          <h2>Se dice de nosotros:</h2>
+          <AboutUs />
+        </section>
+        <section id="gallery">
+          <h2>Delicias Soldán</h2>
+          <p>Descubre nuestra cocina</p>
+          <Gallery />
+        </section>
+        <section id="location">
+          <Location />
         </section>
       </main>
-      <footer></footer>
+      <footer>
+        <Footer />
+      </footer>
     </>
   );
 };

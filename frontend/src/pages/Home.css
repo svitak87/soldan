@@ -115,3 +115,106 @@
   }
 }
 
+/* ========================================
+   GALLERY SECTION — mobile first
+======================================== */
+
+#gallery {
+  background-color: var(--red);
+  color: var(--over-flow);
+  padding: 2.5rem 1rem 3rem;
+}
+
+#gallery h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+
+#gallery p {
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 600px) {
+  #gallery {
+    padding: 3rem 1.5rem 3.5rem;
+  }
+
+  #gallery h2 {
+    margin-bottom: 0.75rem;
+    font-size: 2rem;
+  }
+
+  #gallery p {
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  #gallery {
+    padding: 4rem 2.5rem 4.5rem;
+  }
+
+  #gallery h2 {
+    margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 3vw, 2.75rem);
+  }
+
+  #gallery p {
+    margin-bottom: 2.5rem;
+    font-size: 1.15rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  #gallery {
+    padding-left: clamp(2.5rem, 8vw, 8rem);
+    padding-right: clamp(2.5rem, 8vw, 8rem);
+  }
+}
+
+/* ========================================
+   ABOUT US — subtítulo (mobile first)
+======================================== */
+
+#about-us {
+  padding: 2rem 1rem 0.5rem;
+  text-align: center;
+}
+
+#about-us h2 {
+  max-width: 60ch;
+  margin: 0 auto 1rem;
+  color: var(--red);
+  font-family: var(--sans);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 600px) {
+  #about-us {
+    padding-top: 2.5rem;
+  }
+
+  #about-us h2 {
+    margin-bottom: 1.25rem;
+    font-size: 1.9rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  #about-us {
+    padding-top: 3rem;
+  }
+
+  #about-us h2 {
+    margin-bottom: 1.5rem;
+    font-size: clamp(2rem, 2.4vw, 2.5rem);
+  }
+}
+
